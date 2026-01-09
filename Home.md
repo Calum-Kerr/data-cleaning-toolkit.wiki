@@ -32,5 +32,4 @@ Try the toolkit at: https://www.calumkerr.com/app
 ## Contact
 
 - Email: calumxkerr@gmail.com
-- GitHub: https://github.com/Calum-Kerr/HonoursProject
 
